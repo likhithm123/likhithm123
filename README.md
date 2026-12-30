@@ -11,11 +11,10 @@ I'm a third-year Computer Science (Cybersecurity) student at **VIT Vellore**, wi
 ## Things I've built
 
 <p align="center">
-<a href="https://github.com/likhithm123/OS-SENTINAL-"><img src="art/osentinel.svg" width="49%" alt="OSentinel"></a>
+<a href="https://github.com/likhithm123/website"><img src="art/icetite.svg" width="99%" alt="ic-ETITE'28: Third International Conference, VIT Vellore, 10 and 11 February 2028"></a>
 <a href="https://github.com/likhithm123/CN-PROJECT"><img src="art/ids.svg" width="49%" alt="Network intrusion detection"></a>
 <a href="https://github.com/likhithm123/cisco-ai"><img src="art/netpilot.svg" width="49%" alt="NetPilot AI"></a>
 <a href="https://github.com/likhithm123/FINDIT"><img src="art/findit.svg" width="49%" alt="Findit"></a>
-<a href="https://github.com/likhithm123/SIMULATED-ANNEALING"><img src="art/annealing.svg" width="49%" alt="Simulated annealing"></a>
 <a href="https://github.com/likhithm123/hackathonwebsite"><img src="art/yantra.svg" width="49%" alt="Yantra tech fest"></a>
 <a href="https://github.com/likhithm123/Deep-Learning-Based-Signature-Verification-"><img src="art/signature.svg" width="49%" alt="Signature verification"></a>
 <a href="https://github.com/likhithm123/rust-book-managment"><img src="art/rust.svg" width="49%" alt="Rust bookstore"></a>
@@ -23,16 +22,15 @@ I'm a third-year Computer Science (Cybersecurity) student at **VIT Vellore**, wi
 
 | Project | What it does |
 |---|---|
-| [OSentinel](https://github.com/likhithm123/OS-SENTINAL-) | Host intrusion detection with a two-stage ML pipeline and a live security dashboard |
+| [**ic-ETITE'28**](https://github.com/likhithm123/website) | Website and portal for an international conference: registrations, invoices, visa letters, certificates, and one login across the conference, its hackathon and expo |
 | [Network intrusion detection](https://github.com/likhithm123/CN-PROJECT) | Scores live traffic with signature rules and two ML models, then throttles attacks |
 | [NetPilot AI](https://github.com/likhithm123/cisco-ai) | Turns a plain-English request into a simulated network that heals itself |
 | [Findit](https://github.com/likhithm123/FINDIT) | Searches images and text by meaning, with a vector database |
-| [Simulated annealing](https://github.com/likhithm123/SIMULATED-ANNEALING) | A real-time lab for the travelling salesperson problem |
 | [Yantra tech fest](https://github.com/likhithm123/hackathonwebsite) | Registration, judging and certificates portal for VIT Vellore's tech fest. [See it live](https://yantra27.sujikadosa.cv) |
 | [Signature verification](https://github.com/likhithm123/Deep-Learning-Based-Signature-Verification-) | Spots forged signatures with MobileNetV2 embeddings |
 | [Rust bookstore](https://github.com/likhithm123/rust-book-managment) | A concurrent backend with compile-time memory safety |
 
-Also: [ic-ETITE'28 conference portal](https://github.com/likhithm123/website), [Murgdur luxury fashion store](https://github.com/likhithm123/MARKET-PLACE), [CrowdLedger crowdfunding](https://github.com/likhithm123/CROWD-FUNDING) and [VIT shuttle tracker](https://github.com/likhithm123/VIT-SHUTTLE-TRACK).
+Also: [Murgdur luxury fashion store](https://github.com/likhithm123/MARKET-PLACE), [CrowdLedger crowdfunding](https://github.com/likhithm123/CROWD-FUNDING) and [VIT shuttle tracker](https://github.com/likhithm123/VIT-SHUTTLE-TRACK).
 
 ## Toolkit
 
